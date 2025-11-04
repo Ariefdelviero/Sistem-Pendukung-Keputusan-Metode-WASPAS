@@ -1,0 +1,118 @@
+/* Google Font */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap");
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #333;
+}
+
+.register {
+  background: #ffffff;
+  padding: 40px 30px;
+  border-radius: 16px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+  max-width: 450px;
+  width: 100%;
+  animation: slideIn 0.5s ease-out;
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateY(-30px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+h2 {
+  text-align: center;
+  font-weight: 600;
+  margin-bottom: 30px;
+  color: #5e35b1;
+}
+
+.input-group {
+  margin-bottom: 20px;
+}
+
+.input-group-text {
+  background-color: #5e35b1;
+  color: #fff;
+  border: none;
+  border-radius: 6px 0 0 6px;
+}
+
+.form-control {
+  border-radius: 0 6px 6px 0;
+  border-left: none;
+  box-shadow: none;
+}
+
+.form-control:focus {
+  box-shadow: 0 0 6px rgba(94, 53, 177, 0.5);
+  border-color: #5e35b1;
+}
+
+label {
+  font-weight: 500;
+  margin-bottom: 5px;
+  display: inline-block;
+  margin-top: 15px;
+}
+
+select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ced4da;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  font-family: "Poppins", sans-serif;
+}
+
+select:focus {
+  outline: none;
+  border-color: #5e35b1;
+  box-shadow: 0 0 6px rgba(94, 53, 177, 0.5);
+}
+
+.btn-primary {
+  background-color: #5e35b1;
+  border: none;
+  padding: 12px;
+  font-weight: 600;
+  border-radius: 10px;
+  transition: background-color 0.3s ease;
+  box-shadow: 0 5px 15px rgba(94, 53, 177, 0.4);
+}
+
+.btn-primary:hover {
+  background-color: #4527a0;
+}
+
+.back {
+  display: inline-block;
+  margin-bottom: 25px;
+  text-decoration: none;
+  color: #5e35b1;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.back:hover {
+  color: #4527a0;
+  text-decoration: underline;
+}

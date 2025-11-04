@@ -1,0 +1,152 @@
+/* Font & Reset */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap");
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body,
+html {
+  height: 100%;
+  font-family: "Poppins", sans-serif;
+  background: url("../img/background.jpg") no-repeat center center fixed;
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Container */
+.container {
+  width: 100%;
+  max-width: 560px;
+  padding: 20px;
+}
+
+/* Logo Toko */
+.logo {
+  display: block;
+  margin: 0 auto 30px auto;
+  max-width: 90px;
+  height: auto;
+  animation: fadeIn 0.8s ease-in-out;
+  border-radius: 10px;
+}
+
+/* Login Box */
+.login {
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(10px);
+  border-radius: 15px;
+  padding: 50px 60px;
+  width: 480px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  animation: fadeIn 0.6s ease;
+}
+
+/* Heading */
+.login h1 {
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 30px;
+  color: #113dc3;
+}
+
+/* Input Group */
+.input-group {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.input-group-text {
+  background-color: #3988ff;
+  color: #fff;
+  border: none;
+  border-radius: 8px 0 0 8px;
+  padding: 14px;
+}
+
+.form-control {
+  flex: 1;
+  border: none;
+  border-radius: 0 8px 8px 0;
+  padding: 16px 20px;
+  font-size: 20px;
+  transition: 0.3s;
+}
+
+.form-control:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(57, 136, 255, 0.3);
+}
+
+/* Button */
+button {
+  background: #113dc3;
+  border: none;
+  padding: 18px;
+  width: 100%;
+  cursor: pointer;
+  /* height: 50px; */
+  border-radius: 8px;
+  font-size: 18px;
+  font-weight: bold;
+  color: white;
+  margin-top: 20px;
+}
+
+button:hover {
+  background: #2851ff;
+}
+
+/* Eye Icon (for toggle password) */
+.eye {
+  position: absolute;
+  right: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  color: #aaa;
+  transition: color 0.3s ease;
+}
+
+.eye:hover {
+  color: #113dc3;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .login {
+    padding: 25px 20px;
+  }
+
+  .input-group {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .input-group-text,
+  .form-control {
+    width: 100%;
+    border-radius: 8px;
+  }
+
+  .input-group-text {
+    margin-bottom: 5px;
+  }
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

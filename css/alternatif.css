@@ -1,0 +1,333 @@
+/* Reset margin dan padding */
+body,
+html {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  box-sizing: border-box;
+}
+
+/* Styling untuk body */
+body {
+  display: flex;
+  min-height: 100vh;
+  background-color: #f4f4f9;
+  color: #333;
+  overflow-x: hidden;
+  flex-direction: column; /* Tambahkan untuk mengatur agar navbar dan sidebar tidak tumpang tindih */
+}
+
+/* Navbar Atas */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  background-color: #34495e;
+  color: white;
+  padding: 15px 20px;
+  font-size: 18px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+.navbar-left h2 {
+  margin: 0;
+  padding-left: 50px;
+}
+
+.navbar-right {
+  /* font-size: 14px; */
+  padding-right: 50px;
+  margin: 0;
+}
+
+/* Menu ikon */
+.menu-icon {
+  position: fixed;
+  top: 18px;
+  left: 15px;
+  cursor: pointer;
+  z-index: 1000;
+}
+
+.menu-icon svg {
+  width: 35px;
+  height: 35px;
+  fill: #ffffff;
+}
+
+/* Navigasi */
+nav {
+  width: 250px;
+  background-color: #2c3e50;
+  color: #ecf0f1;
+  position: fixed;
+  top: 60px; /* Untuk menempatkan sidebar setelah navbar */
+  left: -250px; /* Navigasi tersembunyi secara default */
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 20px;
+  box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease-in-out;
+}
+
+nav.active {
+  left: 0; /* Munculkan navigasi */
+}
+
+nav .logo {
+  text-align: center;
+  margin-bottom: 30px;
+  margin-top: 35px;
+}
+a {
+  margin: 0 15px;
+}
+/* Gaya untuk elemen menu */
+.menu-item {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  color: #ffffff;
+  font-size: 15px;
+  padding: 10px 20px;
+  border-radius: 8px;
+  transition: background-color 0.3s ease;
+  margin-top: 15px;
+}
+
+/* Gaya untuk ikon SVG */
+.menu-item svg {
+  width: 20px;
+  height: 20px;
+  margin-right: 14px; /* Jarak antara ikon dan teks */
+}
+
+/* Efek hover */
+.menu-item:hover {
+  background-color: #1978d7;
+  color: white;
+}
+
+/* Konten utama */
+.container {
+  margin: 20px;
+  padding: 20px;
+  flex: 1;
+  transition: all 0.3s ease-in-out;
+  margin-top: 80px; /* Untuk memberi ruang agar konten tidak tertutup navbar atas */
+}
+
+.container.shift {
+  margin-left: 250px; /* Geser konten utama */
+}
+.container {
+  margin-top: 50px;
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+h1 {
+  color: #2c3e50;
+  text-align: center;
+  margin-bottom: 90px;
+  margin-top: 70px;
+}
+
+table {
+  width: 100%;
+  margin-top: 20px;
+  background: #f8f9fa;
+  border-collapse: collapse;
+  border-radius: 5px;
+  overflow: hidden;
+  /* text-align: center; */
+}
+/* Semua sel rata tengah secara default */
+th,
+td {
+  padding: 10px;
+  border: 1px solid #ddd;
+  text-align: center;
+}
+
+/* Khusus kolom "Nama Lokasi" tetap rata kiri */
+td:nth-child(2) {
+  text-align: left;
+}
+
+th {
+  background-color: #11508f;
+  color: white;
+}
+tr:nth-child(even) {
+  background: #f2f2f2;
+}
+tr:hover {
+  background: #dfe6e9;
+}
+
+/* Modal umum */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 999;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+  background-color: rgba(0, 0, 0, 0.6);
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+/* Isi konten modal */
+.modal-content {
+  background-color: #fff;
+  margin: 10% auto;
+  padding: 30px 40px;
+  border-radius: 10px;
+  width: 400px;
+  max-width: 90%;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  position: relative;
+  animation: slideIn 0.4s ease;
+}
+
+.btn-generate {
+  background-color: #2196f3;
+  color: white;
+  padding: 15px 20px;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+  margin-bottom: 10px;
+  font-size: 15px;
+}
+.btn-generate:hover {
+  background-color: #0b7dda;
+}
+.message {
+  margin-top: 10px;
+  font-weight: bold;
+  color: green;
+  text-align: center;
+}
+
+.footer {
+  text-align: center;
+  background-color: #11508f;
+  color: white;
+  margin-top: 20px;
+  /* padding: 15px; */
+  transition: margin-left 0.4s ease;
+}
+
+.footer.shift {
+  margin-left: 250px;
+}
+
+/* ========== RESPONSIVE DESIGN ========== */
+@media (max-width: 768px) {
+  /* Sidebar menjadi overlay */
+  nav {
+    width: 200px;
+    left: -200px;
+    top: 60px;
+  }
+
+  nav.active {
+    left: 0;
+  }
+
+  .container.shift {
+    margin-left: 0; /* Jangan geser konten di layar kecil */
+  }
+
+  .menu-icon {
+    top: 15px;
+    left: 10px;
+  }
+
+  .navbar-left h2 {
+    padding-left: 40px;
+    font-size: 18px;
+  }
+
+  .navbar-right {
+    padding-right: 20px;
+    font-size: 14px;
+  }
+
+  .menu-item {
+    font-size: 14px;
+    padding: 8px 15px;
+  }
+
+  .menu-item svg {
+    margin-right: 10px;
+  }
+
+  .container {
+    margin: 15px 10px;
+    padding: 15px;
+  }
+
+  h1 {
+    font-size: 20px;
+  }
+
+  table {
+    font-size: 12px;
+    overflow-x: auto;
+    display: block;
+  }
+
+  .btn-generate {
+    width: 100%;
+    padding: 10px;
+  }
+
+  .modal-content {
+    padding: 20px;
+    width: 90%;
+  }
+}
+
+@media (max-width: 480px) {
+  .navbar-left h2 {
+    font-size: 16px;
+  }
+
+  .navbar {
+    font-size: 16px;
+    padding: 10px 15px;
+  }
+
+  .menu-icon svg {
+    width: 28px;
+    height: 28px;
+  }
+
+  .menu-item {
+    font-size: 13px;
+    padding: 7px 12px;
+  }
+
+  .container {
+    margin-top: 75px;
+    padding: 12px;
+  }
+
+  table th,
+  table td {
+    padding: 6px;
+  }
+}
